@@ -23,6 +23,5 @@ Automatically controls street lights using ambient light and motion sensing, so 
 - **Interests:** AI & Machine Learning, Software Development
 
 ## Connect with me
-- [LinkedIn](paste-your-LinkedIn-URL)
-- [CodeChef](paste-your-CodeChef-URL)
+- [LinkedIn](https://www.linkedin.com/in/enoch-kumar-13238734a/)
 - [Email](mailto:enochkumar321@gmail.com)
