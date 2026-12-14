@@ -1,10 +1,19 @@
 # Hi, I'm Enoch Kumar 👋
 
-I'm a B.Tech Computer Science student from Andhra Pradesh, India.
+B.Tech Computer Science student (2024–2028) at Vasireddy Venkatadri Institute of Technology, Andhra Pradesh.
 
-- 🌱 Currently building my programming skills and first projects
+- 🌱 Building my programming skills and projects
 - 🤝 Happy to learn and collaborate
 
+## Project
+**Smart Street Light System** (Jun–Jul 2026)
+Automatically controls street lights using ambient light and motion sensing, so they turn on only when needed and save energy.
+
+## Beyond code
+- NSS volunteer: community service, awareness campaigns and campus events
+- Reddit moderator: managing online communities and creating content
+
 ## Connect with me
-- LinkedIn: https://www.linkedin.com/in/enoch-kumar-13238734a/
-- Email: enochkumar321@gmail.com
+- [LinkedIn](paste-your-LinkedIn-URL)
+- [CodeChef](paste-your-CodeChef-URL)
+- [Email](mailto:enochkumar321@gmail.com)
