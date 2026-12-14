@@ -13,6 +13,15 @@ Automatically controls street lights using ambient light and motion sensing, so 
 - NSS volunteer: community service, awareness campaigns and campus events
 - Reddit moderator: managing online communities and creating content
 
+
+## Technical Skills
+
+- **Languages:** Python, Java (Beginner)
+- **Currently Learning:** Programming fundamentals and problem-solving
+- **Tools:** GitHub
+- **Project Hardware:** Arduino Uno, LDR and PIR sensors
+- **Interests:** AI & Machine Learning, Software Development
+
 ## Connect with me
 - [LinkedIn](paste-your-LinkedIn-URL)
 - [CodeChef](paste-your-CodeChef-URL)
